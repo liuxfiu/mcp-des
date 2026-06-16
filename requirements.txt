@@ -5,7 +5,7 @@ mcp>=1.6.0
 # LLM support (optional but recommended)
 anthropic>=0.18.0
 openai>=1.0.0
-google-generativeai>=0.3.0
+google-genai>=1.0.0
 
 # Utilities
 pyyaml>=6.0

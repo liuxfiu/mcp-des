@@ -38,7 +38,9 @@ except ImportError:
     OPENAI_AVAILABLE = False
 
 try:
-    import google.generativeai as genai
+    # New unified Google Gen AI SDK (replaces the deprecated google-generativeai).
+    from google import genai
+    from google.genai import types as genai_types
     GEMINI_AVAILABLE = True
 except ImportError:
     GEMINI_AVAILABLE = False
@@ -153,7 +155,7 @@ class LLMParser:
                 selected_provider = LLMProvider.MOONSHOT
             else:
                 raise ValueError(
-                    "No LLM provider available. Please install anthropic, openai, or google-generativeai "
+                    "No LLM provider available. Please install anthropic, openai, or google-genai "
                     "and set the corresponding API key."
                 )
         
@@ -198,8 +200,7 @@ class LLMParser:
             api_key = os.getenv("GEMINI_API_KEY")
             if not api_key:
                 raise ValueError("GEMINI_API_KEY not set")
-            genai.configure(api_key=api_key)
-            return genai
+            return genai.Client(api_key=api_key)
         
         return None
     
@@ -534,10 +535,10 @@ IMPORTANT:
                 content = response.choices[0].message.content
             
             elif self.provider == LLMProvider.GEMINI:
-                model = self.client.GenerativeModel(self.model)
-                response = model.generate_content(
-                    prompt,
-                    generation_config=genai.types.GenerationConfig(
+                response = self.client.models.generate_content(
+                    model=self.model,
+                    contents=prompt,
+                    config=genai_types.GenerateContentConfig(
                         temperature=self.temperature,
                         max_output_tokens=self.max_tokens
                     )
