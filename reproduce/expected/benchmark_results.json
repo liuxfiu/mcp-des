@@ -1,0 +1,171 @@
+{
+  "summary": {
+    "total": 14,
+    "passed": 14,
+    "model_correct": 14
+  },
+  "results": [
+    {
+      "test_id": "ggc-001",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "num_servers": true,
+        "arrival_rate": true,
+        "service_rate": true
+      },
+      "errors": [],
+      "latency_ms": 16393.01061630249
+    },
+    {
+      "test_id": "ggc-002",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "num_servers": true,
+        "arrival_rate": true,
+        "service_rate": true
+      },
+      "errors": [],
+      "latency_ms": 18364.263772964478
+    },
+    {
+      "test_id": "ggc-003",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "num_servers": true,
+        "arrival_rate": true,
+        "service_rate": true
+      },
+      "errors": [],
+      "latency_ms": 16801.53512954712
+    },
+    {
+      "test_id": "ggc-004",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "num_servers": true,
+        "service_dist": true
+      },
+      "errors": [],
+      "latency_ms": 14742.961406707764
+    },
+    {
+      "test_id": "ggc-005",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "num_servers": true,
+        "service_dist": true
+      },
+      "errors": [],
+      "latency_ms": 15328.81236076355
+    },
+    {
+      "test_id": "inv-001",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "initial_stock": true,
+        "reorder_point": true,
+        "reorder_quantity": true,
+        "lead_time": true
+      },
+      "errors": [],
+      "latency_ms": 12470.575332641602
+    },
+    {
+      "test_id": "inv-002",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "initial_stock": true,
+        "reorder_point": true,
+        "reorder_quantity": true,
+        "lead_time": true
+      },
+      "errors": [],
+      "latency_ms": 13858.592748641968
+    },
+    {
+      "test_id": "asm-001",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "num_inputs": true,
+        "processing_time": true
+      },
+      "errors": [],
+      "latency_ms": 15221.987247467041
+    },
+    {
+      "test_id": "asm-002",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "num_inputs": true,
+        "processing_time": true
+      },
+      "errors": [],
+      "latency_ms": 14882.347583770752
+    },
+    {
+      "test_id": "multi-001",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "triage_num_servers": true,
+        "triage_service_rate": true,
+        "treatment_num_servers": true,
+        "treatment_service_rate": true
+      },
+      "errors": [],
+      "latency_ms": 26303.428649902344
+    },
+    {
+      "test_id": "multi-002",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "check_in_num_servers": true,
+        "security_num_servers": true,
+        "boarding_num_servers": true
+      },
+      "errors": [],
+      "latency_ms": 39299.882888793945
+    },
+    {
+      "test_id": "edge-001",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {},
+      "errors": [],
+      "latency_ms": 16048.12741279602
+    },
+    {
+      "test_id": "edge-002",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "arrival_rate": true,
+        "service_rate": true
+      },
+      "errors": [],
+      "latency_ms": 15286.94224357605
+    },
+    {
+      "test_id": "complex-001",
+      "success": true,
+      "model_correct": true,
+      "params_correct": {
+        "order_taking_num_servers": true,
+        "food_preparation_num_servers": true,
+        "delivery_to_tables_num_servers": true
+      },
+      "errors": [],
+      "latency_ms": 16998.488426208496
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use MCP-DES in your research, please cite the WSC 2026 paper."
+title: "MCP-DES: Model Context Protocol for Discrete-Event Simulation"
+authors:
+  - family-names: "Liu"
+    given-names: "Jason"
+    affiliation: "Florida International University"
+    email: "liux@fiu.edu"
+repository-code: "https://github.com/liuxfiu/mcp-des"
+license: MIT
+version: "1.0.0"
+preferred-citation:
+  type: conference-paper
+  title: "MCP-DES: Bridging Natural Language and Discrete-Event Simulation via Model Context Protocol"
+  authors:
+    - family-names: "Liu"
+      given-names: "Jason"
+  collection-title: "Proceedings of the 2026 Winter Simulation Conference (WSC)"
+  year: 2026
+  publisher:
+    name: "IEEE"

@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-des"
+version = "1.0.0"
+description = "Model Context Protocol for Discrete-Event Simulation"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Jason Liu", email = "liux@fiu.edu"}
+]
+keywords = ["simulation", "des", "mcp", "llm", "natural-language"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+]
+requires-python = ">=3.9"
+dependencies = [
+    "simulus>=1.2.1",
+    "mcp>=1.6.0",
+    "pyyaml>=6.0",
+    "jsonschema>=4.0.0",
+]
+
+[project.optional-dependencies]
+# LLM providers for the natural-language tier. The paper used Kimi K2.5
+# (Moonshot AI), which is reached through the OpenAI-compatible client.
+llm = [
+    "anthropic>=0.18.0",
+    "openai>=1.0.0",
+    "google-generativeai>=0.3.0",
+]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+    "pytest-timeout>=2.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+    "mypy>=1.0.0",
+]
+# Optional HTTP bridge demo (mcp_bridge.py)
+bridge = [
+    "flask>=2.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/liuxfiu/mcp-des"
+Documentation = "https://github.com/liuxfiu/mcp-des/blob/main/README.md"
+Repository = "https://github.com/liuxfiu/mcp-des"
+Issues = "https://github.com/liuxfiu/mcp-des/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_des*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+addopts = "-v --tb=short"
+
+[tool.black]
+line-length = 100
+target-version = ['py39', 'py310', 'py311', 'py312']
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true

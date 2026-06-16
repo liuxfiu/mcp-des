@@ -1,0 +1,50 @@
+# MCP-DES Configuration
+# Configuration for the Model Context Protocol for Discrete-Event Simulation
+
+# LLM Parsing Configuration
+llm_parsing:
+  # Enable LLM-based natural language parsing
+  # When enabled, uses LLM for intent recognition and parameter extraction
+  # Falls back to keyword-based parsing if LLM is unavailable or fails
+  enabled: true
+  
+  # LLM Provider selection
+  # Options: "anthropic", "openai", "gemini", or null for auto-detection
+  # Auto-detection priority: ANTHROPIC > OPENAI > GEMINI (based on API key availability)
+  provider: null
+  
+  # Model name (provider-specific)
+  # If null, uses provider default:
+  #   - anthropic: "claude-3-5-sonnet-20241022"
+  #   - openai: "gpt-4o"
+  #   - gemini: "gemini-1.5-flash"
+  model: null
+  
+  # Sampling temperature (0.0 = deterministic, 1.0 = creative)
+  # Lower values recommended for structured extraction tasks
+  temperature: 0.1
+  
+  # Maximum tokens in LLM response
+  max_tokens: 2000
+  
+  # Cache configuration
+  cache:
+    # Enable response caching to avoid repeated LLM calls
+    enabled: true
+    # Maximum number of cached responses
+    size: 100
+
+# Template Generation Configuration
+generation:
+  # Default validation level for generated templates
+  # Options: SYNTAX, SEMANTIC, SIMULATION, STRESS
+  validation_level: "SEMANTIC"
+  
+  # Include LLM analysis metadata in generated templates
+  include_llm_metadata: true
+
+# API Keys (loaded from environment variables)
+# Set these in your environment or .env file:
+#   ANTHROPIC_API_KEY - for Claude models
+#   OPENAI_API_KEY - for GPT models  
+#   GEMINI_API_KEY - for Gemini models

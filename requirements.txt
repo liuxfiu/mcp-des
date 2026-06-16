@@ -1,0 +1,12 @@
+# Core dependencies
+simulus>=1.2.1
+mcp>=1.6.0
+
+# LLM support (optional but recommended)
+anthropic>=0.18.0
+openai>=1.0.0
+google-generativeai>=0.3.0
+
+# Utilities
+pyyaml>=6.0
+jsonschema>=4.0.0
