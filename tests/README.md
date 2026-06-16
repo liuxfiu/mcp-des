@@ -105,8 +105,8 @@ def test_feature_description():
 Tests run automatically on:
 - Every push to main branch
 - Every pull request
-- Python versions: 3.9, 3.10, 3.11, 3.12
-- Operating systems: Ubuntu, macOS, Windows
+- Python versions: 3.10, 3.11, 3.12
+- Operating systems: Ubuntu, macOS
 
 ## Troubleshooting
 

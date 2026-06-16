@@ -1,7 +1,7 @@
 # MCP-DES: Model Context Protocol for Discrete-Event Simulation
 
 [![tests](https://img.shields.io/badge/tests-161%20passing-brightgreen)](tests/)
-[![python](https://img.shields.io/badge/python-3.9%2B-blue)](https://www.python.org/)
+[![python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 MCP-DES bridges natural language and discrete-event simulation (DES) through the
@@ -167,7 +167,7 @@ pytest tests/ --cov=mcp_des            # with coverage
 | LLM parser | `test_llm_parser.py` | **skipped without an API key** |
 
 Current status: **161 passing, 9 skipped** (the skipped tests need a live LLM
-key). CI runs the offline tier on Python 3.9–3.12 across Linux and macOS — see
+key). CI runs the offline tier on Python 3.10–3.12 across Linux and macOS — see
 [`.github/workflows/ci.yml`](.github/workflows/ci.yml).
 
 ## Project layout
